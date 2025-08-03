@@ -1,0 +1,29 @@
+# Conversion to YAML from Properties formar report
+# Warnings:
+# - The yaml file had comments which are lost in the refactoring!
+spring:
+  application:
+    name: TRAVELPLAN_JRTP
+  datasource:
+    driver-class-name: org.h2.Driver
+    url: jdbc:h2:mem:dbtest
+    username: srinivas
+    password: srinivas
+  jpa:
+    show-sql: true
+server:
+  port: 4041
+
+plan:
+ module:
+  messages:
+    save-success: travel plan id is saved 
+    save-failure:  travel plan id Not  saved
+    find-by-id-not: travel id is not found
+    findbyid-success: pid is edited
+    findbyid-failure: pid is not edited 
+    delete-success: delete Travel plan
+    delete-failure: travel plan is not deleted
+    soft-success: soft deletion
+    soft-failure: does not occour soft deletion
+ 
